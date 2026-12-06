@@ -20,6 +20,8 @@ Runs on Python 3.13, standard library only, no network, no secrets.
 Deterministic: the same bytes on every run.
 """
 
+# The entry is a fixed literal: the program's only job is to emit it verbatim.
+
 from pathlib import Path
 
 ENTRY = (
